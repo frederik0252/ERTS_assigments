@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<section name="Workbench">
+	<item value="" key="gemm_hw-bmmFile"/>
+	<item value="gemm_hw" key="programfpga.hwplatform"/>
+	<item value="false" key="gemm_hw-partial_bit"/>
+	<item value="Local" key="gemm_hw-target"/>
+	<item value="system_wrapper.bit" key="gemm_hw-bitFile"/>
+	<item value="Auto Detect" key="gemm_hw-device"/>
+</section>
